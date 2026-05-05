@@ -24,3 +24,16 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+# Laravel 4 specific (из нижней части)
+bootstrap/compiled.php
+app/storage/
+
+# Laravel 5 & Lumen specific
+public_html/storage
+public_html/hot
+
+# Дополнительно (уже есть, но на всякий случай)
+/.vagrant
+npm-debug.log
+yarn-error.log
